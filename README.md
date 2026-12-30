@@ -4,7 +4,7 @@ A portable personal-overlay system for the configuration directories of agentic 
 
 The mental model is kustomize-style overlays for AI agent config.
 
-**License summary.** agentdock is open source under Apache 2.0 with a Commons Clause restriction. You can use it freely for any purpose including internal company use. You may not sell it, offer it as a hosted service, or commercialize it without a separate commercial license. See `LICENSE` and `COMMERCIAL_LICENSE.md`.
+**License summary.** agentdock is source-available under Apache 2.0 with the Commons Clause. You can use, modify and share it for free, including for internal company use. You may not sell it, or charge for a product or hosted service whose value comes entirely or substantially from agentdock, without a separate commercial license. See `LICENSE` and `COMMERCIAL_LICENSE.md`.
 
 ---
 
